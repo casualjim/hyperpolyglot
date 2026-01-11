@@ -1,10 +1,10 @@
-use polyglot_tokenizer::{self, Token};
+use palate_polyglot_tokenizer::{self, Token};
 use pyo3::prelude::*;
 use pyo3::wrap_pyfunction;
 
 #[pyfunction]
 fn tokenize(content: &str) -> Vec<(&str, String)> {
-    polyglot_tokenizer::tokenize(content)
+    palate_polyglot_tokenizer::tokenize(content)
         .map(|token| match token {
             Token::Ident(t) => ("ident", t.to_string()),
             Token::Symbol(t) => ("symbol", t.to_string()),

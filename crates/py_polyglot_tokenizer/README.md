@@ -1,5 +1,5 @@
 # Py Polyglot Tokenizer
-A python interface for [Polyglot Tokenizer](https://github.com/monkslc/hyperpolyglot/tree/master/crates/polyglot_tokenizer)
+A python interface for [Palate Polyglot Tokenizer](../palate_polyglot_tokenizer)
 
 ### Usage
 ```

@@ -10,4 +10,4 @@ crate-type = ["cdylib"]
 
 [dependencies]
 pyo3 = {version = "0.9.2", features = ["extension-module"] }
-polyglot_tokenizer = { path="../polyglot_tokenizer" }
+palate_polyglot_tokenizer = { path="../palate_polyglot_tokenizer" }

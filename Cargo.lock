@@ -174,24 +174,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "hyperpolyglot"
-version = "0.1.7"
-dependencies = [
- "clap",
- "ignore",
- "lazy_static",
- "num_cpus",
- "pcre2",
- "phf",
- "phf_codegen",
- "polyglot_tokenizer",
- "regex",
- "serde",
- "serde_yaml",
- "termcolor",
-]
-
-[[package]]
 name = "ignore"
 version = "0.4.14"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -329,6 +311,31 @@ dependencies = [
 ]
 
 [[package]]
+name = "palate"
+version = "0.2.0"
+dependencies = [
+ "clap",
+ "ignore",
+ "lazy_static",
+ "num_cpus",
+ "palate_polyglot_tokenizer",
+ "pcre2",
+ "phf",
+ "phf_codegen",
+ "regex",
+ "serde",
+ "serde_yaml",
+ "termcolor",
+]
+
+[[package]]
+name = "palate_polyglot_tokenizer"
+version = "0.2.1"
+dependencies = [
+ "circular-queue",
+]
+
+[[package]]
 name = "parking_lot"
 version = "0.10.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -442,13 +449,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "05da548ad6865900e60eaba7f589cc0783590a92e940c26953ff81ddbab2d677"
 
 [[package]]
-name = "polyglot_tokenizer"
-version = "0.2.1"
-dependencies = [
- "circular-queue",
-]
-
-[[package]]
 name = "proc-macro-hack"
 version = "0.5.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -467,7 +467,7 @@ dependencies = [
 name = "py_polyglot_tokenizer"
 version = "0.1.0"
 dependencies = [
- "polyglot_tokenizer",
+ "palate_polyglot_tokenizer",
  "pyo3",
 ]
 
